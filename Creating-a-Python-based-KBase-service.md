@@ -13,11 +13,11 @@ test
 
 #### What do these files/directories contain ?
 
-**README**
+**`README`**
 
 Document your project to make your user's lives easier.
 
-**DEPENDENCIES**
+**`DEPENDENCIES`**
 
 This file contains a list of all modules this project depends on, e.g. if it depends on modules auth and jars, it would look like
 
@@ -27,7 +27,7 @@ jars
 ```
 
 
-**Makefile** 
+**`Makefile`** 
 
 `dev_container` contains a template directory that contains the file `module.Makefile`. This file defines a starting point for Makefiles within the KBase system. Copy the file to your project's root directory and change the following lines:
 
