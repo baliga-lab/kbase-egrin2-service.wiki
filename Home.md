@@ -10,3 +10,4 @@ This project has 2 purposes:
 Read how to:
 
   * [Get your developer credentials](wiki/Prerequisite:-Retrieving-your-KBase-development-credentials)
+  * [Running and Managing Server Instances](wiki/Running-and-managing-Magellan-server-instances)
