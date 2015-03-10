@@ -1,12 +1,16 @@
 ### Project layout
 
-It seems that the only mandatory elements of the project structure are `Makefile` and `DEPENDENCIES`, however, it is recommended to have a consistent directory layout in order to organize your project. This is a suggestion how we decided to structure the EGRIN2 project.
+It seems that the only mandatory elements of the project structure are `Makefile`, `DEPENDENCIES` and the `service` directory, however, it is recommended to have a consistent directory layout in order to organize your project. This is a suggestion how we decided to structure the EGRIN2 project.
 
 ```
 README.md or README
 DEPENDENCIES
 Makefile
 <Service>.spec
+service
+  process.tt
+  start_service.tt
+  stop_service.tt
 src
 test
 ```
