@@ -12,8 +12,20 @@ Using your editor of choice, open `dev_container/Makefile` and edit the line
 ```
 TARGET=~/mykb/deployment
 ```
-
 This ensures that make deploy will write into the user directory and prevent permission issues.
+
+**Note:** The dev_container's bootstrap script has a bug and hardcodes the deployment directory. In `bootstrap.cfg` the line
+
+```
+target = /kb/deployment
+```
+
+should be changed to
+
+```
+target = /home/ubuntu/mykb/deployment
+```
+
 
 ```
 $ cd dev_container/modules
