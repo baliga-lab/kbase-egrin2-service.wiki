@@ -10,7 +10,7 @@ You will then be logged in to the KBase system, currently, a fresh user account 
 
 ```
 $ source KBASE.Dev-openrc.sh
-Enter Magellan password:
+Please enter your OpenStack password:
 <Magellan password>
 ```
 
@@ -23,8 +23,10 @@ If you have experience with EC2, the system features should be quite familiar. T
 You can start an instance using the command
 
 ```
-$ nova boot --flavor i2.xlarge.sd --image <image-id> --key-name <key-pair-name> --security-groups default,SSH <server-name>
+$ nova boot --flavor <flavor-name> --image <image-id> --key-name <key-pair-name> --security-groups default,SSH <server-name>
 ```
+
+The available flavors can be obtained using `nova flavor-list` and the available images are obtained with `nova image-list`, the latest KBase development images is currently `kbase-image-v26` which has id `eafe88bb-1c80-46cd-a590-55214f9479d2`.
 
 This will start an instance with access to some frequently used ports. To see the instance's status, enter `nova show <server-name>`, which will also show the internal IP address of the instance to connect to.
 
