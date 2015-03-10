@@ -2,6 +2,8 @@
 
 It seems that the only mandatory elements of the project structure are `Makefile`, `DEPENDENCIES` and the `service` directory, however, it is recommended to have a consistent directory layout in order to organize your project. This is a suggestion how we decided to structure the EGRIN2 project.
 
+We also recommend to support the make targets as defined in the Makefile template, when possible since it helps improving consistency across KBase module projects.
+
 ```
 README.md or README
 DEPENDENCIES
