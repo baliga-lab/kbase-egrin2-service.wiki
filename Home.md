@@ -1,4 +1,6 @@
-Welcome to the kbase-egrin2-service Wiki!
+## Welcome to the kbase-egrin2-service Wiki!
+
+### Introduction
 
 This project has 2 purposes:
 
