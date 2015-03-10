@@ -7,3 +7,6 @@ This project has 2 purposes:
   1. Integrate the ISB Baliga Lab's EGRIN2 pipeline as a KBase service
   2. Act as a template and up-to-date, consistently documented starting point to build KBase services in a clean and organized way
 
+Read how to:
+
+  * [Get your developer credentials](wiki/Prerequisite:-Retrieving-your-KBase-development-credentials)
