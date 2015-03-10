@@ -1,0 +1,3 @@
+### Starting from a vanilla KBase image
+
+kbase-image-v26 is an Ubuntu Linux system that has preinstalled development software, some of which is located under `/kb/runtime`. This is important to know since the KBase development system refers to a "bootstrapped system" in various of the components. This image represents a system that has already mostly been "bootstrapped" and based on this, the components of the development system that are available on [github](https://github.com/kbase), are installed.
