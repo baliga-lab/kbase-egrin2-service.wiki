@@ -11,7 +11,7 @@ src
 test
 ```
 
-#### Explanation
+#### What do these files/directories contain ?
 
 **README**
 
@@ -39,3 +39,6 @@ SERVICE_PORT = <your service port>
 
 Depending on your project you might have to make adjustments and enhancements.
 
+**<Service>.spec**
+
+KBase services are defined in a platform independent way using an Interface Definition Language (IDL). The <Service>.spec file defines your services' data types and functions.
