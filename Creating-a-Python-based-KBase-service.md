@@ -46,3 +46,13 @@ Depending on your project you might have to make adjustments and enhancements.
 **`<Service>.spec`**
 
 KBase services are defined in a platform independent way using an Interface Definition Language (IDL). The <Service>.spec file defines your services' data types and functions.
+
+In order to compile the interface description, enter
+
+```
+$ make build-libs
+```
+
+**`service` directory**
+
+
