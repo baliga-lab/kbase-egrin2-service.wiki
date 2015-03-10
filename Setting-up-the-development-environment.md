@@ -7,24 +7,12 @@ $ git clone git@github.com:kbase/dev_container.git
 $ mkdir mykb
 ```
 
-Using your editor of choice, open `dev_container/Makefile` and edit the line
+**Note:** The dev_container's bootstrap script has a bug and hardcodes the deployment directory. In order to use our own deployment directory, we need to change the Makefile. Using your editor of choice, open `dev_container/Makefile` and edit the line
 
 ```
 TARGET=~/mykb/deployment
 ```
 This ensures that make deploy will write into the user directory and prevent permission issues.
-
-**Note:** The dev_container's bootstrap script has a bug and hardcodes the deployment directory. In `bootstrap.cfg` the line
-
-```
-target = /kb/deployment
-```
-
-should be changed to
-
-```
-target = /home/ubuntu/mykb/deployment
-```
 
 
 ```
