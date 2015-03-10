@@ -11,4 +11,8 @@ src
 test
 ```
 
-`dev_container` contains a template directory
+#### Explanation
+
+**Makefile** 
+
+`dev_container` contains a template directory that contains the file `module.Makefile`. This file defines a starting point for Makefiles within the KBase system.
