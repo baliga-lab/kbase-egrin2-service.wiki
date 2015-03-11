@@ -4,7 +4,7 @@ It seems that the only mandatory elements of the project structure are `Makefile
 
 We also recommend to support the make targets as defined in the Makefile template, when possible since it helps improving consistency across KBase module projects.
 
-```
+```bash
 README.md or README
 DEPENDENCIES
 Makefile
@@ -52,7 +52,7 @@ KBase services are defined in a platform independent way using an Interface Defi
 
 In order to compile the interface description, enter
 
-```
+```bash
 $ make build-libs
 ```
 
