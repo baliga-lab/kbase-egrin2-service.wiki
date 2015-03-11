@@ -89,4 +89,10 @@ $ make deploy
 ```
 Upon successful completion, the directory configured in the `TARGET` variable in `dev_container`'s top-level `Makefile` contains the entire runtime environment required to execute the service, including the `start_service` and `stop_service` scripts. The libraries of the services's dependencies are in `$TARGET/lib`, for python the top-level package is always `biokbase`.
 
-Your service is located in `$TARGET/services/<your service>`.
+Your service is located in `$TARGET/services/<your service>`. So:
+
+```bash
+cd $TARGET/services/myservice
+./start_service
+```
+
