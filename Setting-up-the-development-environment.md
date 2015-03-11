@@ -9,7 +9,7 @@ $ mkdir mykb
 
 **Note:** The dev_container's bootstrap script has a bug and hardcodes the deployment directory. In order to use our own deployment directory, we need to change the Makefile. Using your editor of choice, open `dev_container/Makefile` and edit the line
 
-```
+```make
 TARGET=~/mykb/deployment
 ```
 This ensures that make deploy will write into the user directory and prevent permission issues.
