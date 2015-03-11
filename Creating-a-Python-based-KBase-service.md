@@ -98,7 +98,7 @@ This is the entry point of your service, that establishes the service in the run
 
 This is the skeleton that the type compiler generated from the service specification. Use this file as a starting point and fill in the service logic.
 
-**Note:** In general, leave the comments created by the code generator in the skeleton code, and fill in the code in between the `#BEGIN...` and `#END...` sections, the code generator can then regenerate the skeleton without destroying your code.
+**Note:** *In general, leave the comments created by the code generator in the skeleton code, and fill in the code in between the `#BEGIN...` and `#END...` sections, the code generator can then regenerate the skeleton without destroying your code.*
 
 **`biokbase/myservice/Client.py`**
 
