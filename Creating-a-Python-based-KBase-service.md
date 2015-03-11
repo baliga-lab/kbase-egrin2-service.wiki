@@ -66,7 +66,7 @@ Depending on the implementation language you are using, `start_service.tt` and `
 
 To see how one could start writing a small KBase service in Python from scratch, we have written a small [tutorial](wiki/Tutorial:-Hello-World-in-KBase-with-Python).
 
-In general, start by defining the service in your service description file
+In general, start by defining the service in a service description file. KBase services are described using a platform independent description language (IDL).
 
 ```objective-c
 module MyService {
@@ -76,9 +76,31 @@ module MyService {
 };
 ```
 
+Compile the service description:
+
 ```bash
-make build-libs
+$make build-libs
 ```
+
+This will result in the following files generated in `dev_container/lib` (files relevant for Perl development were deliberately omitted):
+
+```
+MyServiceServer.py
+MyServiceImpl.py
+biokbase/myservice/Client.py
+```
+
+`MyServiceServer.py`
+
+This is the entry point of your service, that establishes the service in the runtime environment. You can leave this file alone.
+
+`MyServiceImpl.py`
+
+This is the skeleton that the type compiler generated from the service specification. Use this file as a starting point and fill in the service logic.
+
+`biokbase/myservice/Client.py`
+
+This is the module that Python client applications use to use your service. Leave this alone as well.
 
 ### Building and testing your service
 
