@@ -5,7 +5,7 @@ It seems that the only mandatory elements of the project structure are `Makefile
 We also recommend to support the make targets as defined in the Makefile template, when possible since it helps improving consistency across KBase module projects.
 
 ```
-README.md or README
+README.md
 DEPENDENCIES
 Makefile
 <Service>.spec
@@ -22,9 +22,9 @@ deploy.cfg
 
 #### What do these files/directories contain ?
 
-**`README`**
+**`README.md`**
 
-Document your project to make your user's lives easier.
+Describe your project to make your user's lives easier.
 
 **`DEPENDENCIES`**
 
