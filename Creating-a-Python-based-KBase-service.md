@@ -14,6 +14,8 @@ service
   start_service.tt
   stop_service.tt
 lib
+client-tests
+script-tests
 server-tests
 deploy.cfg
 ```
@@ -117,11 +119,12 @@ This is the skeleton that the type compiler generated from the service specifica
 This is the module that Python client applications use to use your service. Leave this alone as well.
 
 
-### Building and testing your service
+### Building and running your service
 
 ```bash
 $ make deploy
 ```
+
 Upon successful completion, the directory configured in the `TARGET` variable in `dev_container`'s top-level `Makefile` contains the entire runtime environment required to execute the service, including the `start_service` and `stop_service` scripts. The libraries of the services's dependencies are in `$TARGET/lib`, for python the top-level package is always `biokbase`.
 
 Your service is located in `$TARGET/services/<your service>`. So:
