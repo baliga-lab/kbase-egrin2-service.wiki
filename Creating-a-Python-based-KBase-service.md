@@ -62,8 +62,10 @@ The `service` directory provides a way for the KBase runtime to control your web
 
 Depending on the implementation language you are using, `start_service.tt` and `stop_service.tt` should be changed. The default tool defined by the dev_container templates is starman, a PSGI server, since the default implementation language of KBase is Perl. Since we use Python, we use the uwsgi tool to start our service. Whatever you use, ensure that the tool is able to run your web service as a daemon and write the process id into a file so your service can be shut down.
 
+### Writing your service
 
 To see how one could start writing a small KBase service in Python from scratch, we have written a small [tutorial](wiki/Tutorial:-Hello-World-in-KBase-using-Python-and-Flask).
+
 ### Building and testing your service
 
 ```bash
