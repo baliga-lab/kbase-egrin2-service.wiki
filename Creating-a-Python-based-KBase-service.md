@@ -66,6 +66,17 @@ Depending on the implementation language you are using, `start_service.tt` and `
 
 To see how one could start writing a small KBase service in Python from scratch, we have written a small [tutorial](wiki/Tutorial:-Hello-World-in-KBase-with-Python).
 
+In general, start by defining the service in your service description file
+
+```idl
+module MyService {
+  typedef string result_type;
+
+  funcdef operation1(int arg) returns (result_type result);
+};
+
+```
+
 ### Building and testing your service
 
 ```bash
