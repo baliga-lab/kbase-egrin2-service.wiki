@@ -1,1 +1,0 @@
-This is a step-by-step tutorial for creating a minimal Python-based KBase service without dependencies on other KBase modules, so to say the "Hello world" of KBase modules with Python. 
