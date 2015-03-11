@@ -4,7 +4,7 @@ It seems that the only mandatory elements of the project structure are `Makefile
 
 We also recommend to support the make targets as defined in the Makefile template, when possible since it helps improving consistency across KBase module projects.
 
-```bash
+```
 README.md or README
 DEPENDENCIES
 Makefile
@@ -37,7 +37,7 @@ jars
 
 `dev_container` contains a template directory that contains the file `module.Makefile`. This file defines a starting point for Makefiles within the KBase system. Copy the file to your project's root directory and change the following lines:
 
-```
+```make
 SERVICE_SPEC = <your service>.spec
 SERVICE_NAME = <your service name>
 SERVICE_PORT = <your service port>
@@ -88,7 +88,7 @@ if __name__ == '__main__':
 
 ### Building and testing your service
 
-```
+```bash
 $ make deploy
 ```
 Upon successful completion, the directory configured in the `TARGET` variable in `dev_container`'s top-level `Makefile` contains the entire runtime environment required to execute the service, including the `start_service` and `stop_service` scripts. The libraries of the services's dependencies are in `$TARGET/lib`, for python the top-level package is always `biokbase`.
