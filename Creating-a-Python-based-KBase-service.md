@@ -65,7 +65,8 @@ Depending on the implementation language you are using, `start_service.tt` and `
 ### Writing your service
 
 As a test if you have the pieces in place, try writing a minimal Flask-based service. Install flask and its dependencies on your instance and write a small `service.py`:
-```
+
+```python
 #!/usr/bin/env python                                                                               
 from flask import Flask, Response
 import flask
