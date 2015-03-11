@@ -79,10 +79,10 @@ module MyService {
 Compile the service description:
 
 ```bash
-$make build-libs
+$ make build-libs
 ```
 
-This will result in the following files generated in `$TARGET/lib` (files relevant for Perl development were deliberately omitted):
+This will result in the following files generated in `lib` (files relevant for Perl development were deliberately omitted):
 
 ```
 MyServiceServer.py
@@ -97,6 +97,8 @@ This is the entry point of your service, that establishes the service in the run
 **`MyServiceImpl.py`**
 
 This is the skeleton that the type compiler generated from the service specification. Use this file as a starting point and fill in the service logic.
+
+**Note:** In general, leave the comments created by the code generator in the skeleton code, and fill in the code in between the `#BEGIN...` and `#END...` sections, the code generator can then regenerate the skeleton without destroying your code.
 
 **`biokbase/myservice/Client.py`**
 
