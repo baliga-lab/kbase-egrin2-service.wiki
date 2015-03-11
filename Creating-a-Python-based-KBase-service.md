@@ -82,7 +82,7 @@ Compile the service description:
 $make build-libs
 ```
 
-This will result in the following files generated in `dev_container/lib` (files relevant for Perl development were deliberately omitted):
+This will result in the following files generated in `$TARGET/lib` (files relevant for Perl development were deliberately omitted):
 
 ```
 MyServiceServer.py
