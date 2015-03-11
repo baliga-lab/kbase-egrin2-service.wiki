@@ -68,7 +68,7 @@ To see how one could start writing a small KBase service in Python from scratch,
 
 In general, start by defining the service in your service description file
 
-```idl
+```objective-c
 module MyService {
   typedef string result_type;
 
