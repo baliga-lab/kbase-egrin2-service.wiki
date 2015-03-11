@@ -64,7 +64,7 @@ Depending on the implementation language you are using, `start_service.tt` and `
 
 ### Writing your service
 
-To see how one could start writing a small KBase service in Python from scratch, we have written a small [tutorial](wiki/Tutorial:-Hello-World-in-KBase-using-Python-and-Flask).
+To see how one could start writing a small KBase service in Python from scratch, we have written a small [tutorial](wiki/Tutorial:-Hello-World-in-KBase-with-Python).
 
 ### Building and testing your service
 
