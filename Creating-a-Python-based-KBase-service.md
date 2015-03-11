@@ -69,7 +69,6 @@ As a test if you have the pieces in place, try writing a minimal Flask-based ser
 ```python
 #!/usr/bin/env python                                                                               
 from flask import Flask, Response
-import flask
 import json
 
 app = Flask(__name__)
