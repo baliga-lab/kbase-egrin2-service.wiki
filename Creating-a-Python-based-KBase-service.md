@@ -41,6 +41,7 @@ jars
 SERVICE_SPEC = <your service>.spec
 SERVICE_NAME = <your service name>
 SERVICE_PORT = <your service port>
+SERVICE_DIR  = $(SERVICE_NAME)
 ```
 
 Depending on your project you might have to make adjustments and enhancements.
