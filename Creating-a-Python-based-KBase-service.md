@@ -90,15 +90,15 @@ MyServiceImpl.py
 biokbase/myservice/Client.py
 ```
 
-`MyServiceServer.py`
+**`MyServiceServer.py`**
 
 This is the entry point of your service, that establishes the service in the runtime environment. You can leave this file alone.
 
-`MyServiceImpl.py`
+**`MyServiceImpl.py`**
 
 This is the skeleton that the type compiler generated from the service specification. Use this file as a starting point and fill in the service logic.
 
-`biokbase/myservice/Client.py`
+**`biokbase/myservice/Client.py`**
 
 This is the module that Python client applications use to use your service. Leave this alone as well.
 
