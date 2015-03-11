@@ -74,7 +74,10 @@ module MyService {
 
   funcdef operation1(int arg) returns (result_type result);
 };
+```
 
+```bash
+make build-libs
 ```
 
 ### Building and testing your service
