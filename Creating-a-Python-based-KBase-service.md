@@ -62,4 +62,9 @@ The `service` directory provides a way for the KBase runtime to control your web
 
 Depending on the implementation language you are using, `start_service.tt` and `stop_service.tt` should be changed. The default tool defined by the dev_container templates is starman, a PSGI server, since the default implementation language of KBase is Perl. Since we use Python, we use the uwsgi tool to start our service. Whatever you use, ensure that the tool is able to run your web service as a daemon and write the process id into a file so your service can be shut down.
 
+```
+$ make deploy
+```
+Upon successful completion, the directory configured in the `TARGET` variable in `dev_container`'s top-level `Makefile` contains the entire runtime environment required to execute the service, including the `start_service` and `stop_service` scripts. The libraries of the services's dependencies are in `$TARGET/lib`, for python the top-level package is always `biokbase`.
 
+Your service is located in `$TARGET/services/<your service>`.
