@@ -14,7 +14,8 @@ service
   start_service.tt
   stop_service.tt
 lib
-test
+server-tests
+deploy.cfg
 ```
 
 #### What do these files/directories contain ?
@@ -62,9 +63,20 @@ The `service` directory provides a way for the KBase runtime to control your web
 
 Depending on the implementation language you are using, `start_service.tt` and `stop_service.tt` should be changed. The default tool defined by the dev_container templates is starman, a PSGI server, since the default implementation language of KBase is Perl. Since we use Python, we use the uwsgi tool to start our service. Whatever you use, ensure that the tool is able to run your web service as a daemon and write the process id into a file so your service can be shut down.
 
-### Writing your service
+**`lib` directory**
 
-To see how one could start writing a small KBase service in Python from scratch, we have written a small [tutorial](wiki/Tutorial:-Hello-World-in-KBase-with-Python).
+The `build-libs` and `deploy` phase will write files into this directory, ensure that your .gitignore contains the files that you do not want to be under version control. In general, you only want your service skeleton and support logic here.
+
+**`client-tests`, `scripts-tests` and `server-tests` directories**
+
+Add your automated test suite here. The KBase build standard currently provides tests for the client library, the service and scripts.
+
+
+**`deploy.cfg`**
+
+This is a means of providing custom configuration to your service, e.g. service URLs, database credentials etc. This is a file in ini file format, you should provide section that is named like your service, during the deployment phase, this gets merged into a global deploy.cfg file and will be passed to your service.
+
+### Writing your service
 
 In general, start by defining the service in a service description file. KBase services are described using a platform independent description language (IDL).
 
@@ -103,6 +115,7 @@ This is the skeleton that the type compiler generated from the service specifica
 **`biokbase/myservice/Client.py`**
 
 This is the module that Python client applications use to use your service. Leave this alone as well.
+
 
 ### Building and testing your service
 
