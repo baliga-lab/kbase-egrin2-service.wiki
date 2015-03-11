@@ -13,7 +13,7 @@ service
   process.tt
   start_service.tt
   stop_service.tt
-src
+lib
 test
 ```
 
