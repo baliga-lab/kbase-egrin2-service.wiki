@@ -1,6 +1,6 @@
 ### Introduction
 
-This page describes the general guidelines for maintenance and development of this module.
+This page describes the general guidelines for maintenance and development of this module. It is assumed that the developer has already obtained the required credentials to create instances in the Magellan OpenStack system and has set up a basic development environment. Please consult the relevant pages in this Wiki if this is not the case.
 
 ### General Rules
 
