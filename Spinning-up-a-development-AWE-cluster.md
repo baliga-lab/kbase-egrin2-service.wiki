@@ -8,7 +8,7 @@ Start your instance you want to run the server on. Ensure that
 
   * the instance's security groups allow at least ssh, and the AWE server's site and API ports, by default these are 7079 and 7080
   * MongoDB is installed, since AWE will not start without a running MongoDB server
-  * there is a working dev_container environment in place
+  * there is a working [dev_container environment](Setting-up-the-development-environment) in place
 
 ```bash
 $ cd dev_container
