@@ -87,7 +87,7 @@ module MyService {
 
 Compile the service description:
 
-**Note:** ***We always assume that you have successfully bootstrapped the `dev_container` environment sourced the `user-env.sh` in the `dev_container` top-level directory.***
+**Note:** *We always assume that you have successfully bootstrapped the `dev_container` environment sourced the `user-env.sh` in the `dev_container` top-level directory.*
 
 ```bash
 $ make build-libs
