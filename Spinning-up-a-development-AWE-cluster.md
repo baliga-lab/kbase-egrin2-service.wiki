@@ -18,7 +18,7 @@ $ cd modules
 $ git clone git@github.com:kbase/awe_service.git
 ```
 
-Ensure that the dev_container directory has a `bin` directory, the `awe_service` requires its existence for deployment. Part of the installation can also only be done with root access rights, since it requires access to the /mnt/awe directory.
+Ensure that the `dev_container` directory has a `bin` directory, the `awe_service` requires its existence for deployment. Part of the installation can also only be done with root access rights, since it requires access to the `/mnt/awe` directory.
 
 ```bash
 $ cd ..
