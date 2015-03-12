@@ -33,4 +33,4 @@ $ ./start_service
 
 ### Setting up the client nodes
 
-TODO
+The steps are almost identical as in the server setup, but instead of `./start_service`, `./start_aweclient` is run. In the project's `deploy.cfg`, ensure that `server-url` is set to the the URL of the server node's IP address.
