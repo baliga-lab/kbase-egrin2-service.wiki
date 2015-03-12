@@ -2,3 +2,32 @@
 
 The EGRIN2 service makes heavy use of the [AWE system](https://github.com/MG-RAST/AWE) in order to offload computation to a number of nodes. The KBase environment offers this system through a service interface. See the project's [github project](https://github.com/kbase/awe_service) for further information.
 
+### Setting up the server
+
+Start your instance you want to run the server on. Ensure that
+
+  * the instance's security groups allow at least ssh, and the AWE server's site and API ports, by default these are 7079 and 7080
+  * MongoDB is installed, since AWE will not start without a running MongoDB server
+  * there is a working dev_container environment in place
+
+```bash
+$ cd dev_container
+$ mkdir bin  # only if it does not exist
+$ cd modules
+... checkout base dependencies
+$ git clone git@github.com:kbase/awe_service.git
+```
+
+Ensure that the dev_container directory has a `bin` directory, the `awe_service` requires its existence for deployment. Part of the installation can also only be done with root access rights, since it requires access to the /mnt/awe directory.
+
+```bash
+$ cd ..
+$ sudo su
+$ source user-env.sh
+$ make
+$ make deploy
+$ logout
+$ cd $TARGET/services/awe_service  # your deployment directory
+$ ./start_service
+```
+
