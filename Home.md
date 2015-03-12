@@ -9,6 +9,7 @@ This project has 2 purposes:
 
 Read how to:
 
+  * [Maintain and develop this module](wiki/Development-Guidelines-for-the-EGRIN2-Service-Module)
   * [Get your developer credentials](wiki/Prerequisite:-Retrieving-your-KBase-development-credentials)
   * [Run and manage Server Instances](wiki/Running-and-managing-Magellan-server-instances)
   * [Set up your development environment](wiki/Setting-up-the-development-environment)
