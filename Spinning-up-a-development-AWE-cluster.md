@@ -31,3 +31,6 @@ $ cd $TARGET/services/awe_service  # your deployment directory
 $ ./start_service
 ```
 
+### Setting up the client nodes
+
+TODO
