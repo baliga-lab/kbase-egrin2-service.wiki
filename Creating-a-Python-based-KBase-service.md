@@ -130,4 +130,3 @@ Your service is located in `$TARGET/services/<your service>`. So:
 cd $TARGET/services/myservice
 ./start_service
 ```
-
