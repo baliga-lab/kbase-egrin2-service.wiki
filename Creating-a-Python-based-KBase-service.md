@@ -54,12 +54,6 @@ Depending on your project you might have to make adjustments and enhancements.
 
 KBase services are defined in a platform independent way using an Interface Definition Language (IDL). The <Service>.spec file defines your services' data types and functions.
 
-In order to compile the interface description, enter
-
-```bash
-$ make build-libs
-```
-
 **`service` directory**
 
 The `service` directory provides a way for the KBase runtime to control your web service in a platform-independent way. The scripts `process.tt`, `start_service.tt`, `stop_service.tt` and `upstart.tt` are template files that are used to generate the actual service scripts after invoking `make deploy`.
@@ -92,6 +86,8 @@ module MyService {
 ```
 
 Compile the service description:
+
+**Note:** ***We always assume that you have successfully bootstrapped the `dev_container` environment sourced the `user-env.sh` in the `dev_container` top-level directory.***
 
 ```bash
 $ make build-libs
