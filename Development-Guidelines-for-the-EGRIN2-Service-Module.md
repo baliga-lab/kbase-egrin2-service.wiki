@@ -2,7 +2,7 @@
 
 This page describes the general guidelines for maintenance and development of this module. It is assumed that the developer has already obtained the required credentials to create instances in the Magellan OpenStack system and has set up a basic development environment. Please consult the relevant pages in this Wiki if this is not the case.
 
-### General Rules
+### General Philosophy
 
   * Avoid adding or modifying the project structure that is supported by `dev_container`'s Makefile and avoid adding custom targets when possible. Not only will this help users of our module, but will also minimize future changes in the KBase development environment.
   * The service skeleton (`*Impl.py`) should not contain the service logic, it is intended to delegate to the service implementation modules. Since the skeleton is frequently regenerated, we try to minimize application logic.
