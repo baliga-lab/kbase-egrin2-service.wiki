@@ -28,13 +28,3 @@ $ ./bootstrap /kb/runtime
 ```
 
 This will set up the development environment and generate environment setup scripts.
-
-**Note:**
-
-You might encounter a Perl path issue, in order to prevent this, edit `user_env.sh` and make sure this line is set:
-
-```bash
-export KB_PERL_PATH=/home/ubuntu/dev_container/modules/typecomp/lib
-```
-
-If it is empty, building will result in the type compiler not being able to find its modules.
