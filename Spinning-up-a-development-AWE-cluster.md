@@ -2,7 +2,9 @@
 
 The EGRIN2 service makes heavy use of the [AWE system](https://github.com/MG-RAST/AWE) in order to offload computation to a number of nodes. The KBase environment offers this system through a service interface. See the project's [github project](https://github.com/kbase/awe_service) for further information.
 
-### Setting up the server
+### Setting up the server for AWE and Shock
+
+For development, we will run both AWE and Shock on the same host machine, the clients will run on separate machines.
 
 Start your instance you want to run the server on. Ensure that
 
