@@ -4,7 +4,7 @@ The EGRIN2 service makes heavy use of the [AWE system](https://github.com/MG-RAS
 
 ### Setting up the server for AWE and Shock
 
-During development, we will run the EGRIN2, AWE and Shock services on the same host machine, while the AWE clients will run on separate machines. This reduces the effort of managing multiple instances during development time.
+During development, we will run the EGRIN2, AWE and Shock services on the same host machine, while the AWE clients will run on separate machines. This reduces the effort of managing multiple instances and their software dependencies during development time.
 
 Start your instance you want to run the server on. Ensure that
 
