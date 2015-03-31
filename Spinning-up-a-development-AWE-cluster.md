@@ -16,9 +16,10 @@ $ mkdir bin  # only if it does not exist
 $ cd modules
 ... checkout base dependencies
 $ git clone git@github.com:kbase/awe_service.git
+$ git clone git@github.com:kbase/shock_service.git
 ```
 
-Ensure that the `dev_container` directory has a `bin` directory, the `awe_service` requires its existence for deployment. Part of the installation can also only be done with root access rights, since it requires access to the `/mnt/awe` directory.
+Ensure that the `dev_container` directory has a `bin` directory, the `awe_service` requires its existence for deployment. Part of the installation can also only be done with root access rights, since it requires write access to directories outside of the ubuntu user's home directory.
 
 ```bash
 $ cd ..
@@ -27,7 +28,18 @@ $ source user-env.sh
 $ make
 $ make deploy
 $ logout
+```
+
+Starting AWE
+```bash
 $ cd $TARGET/services/awe_service  # your deployment directory
+$ ./start_service
+```
+
+Starting Shock
+```bash
+$ sudo su
+$ cd $TARGET/services/shock_service  # your deployment directory
 $ ./start_service
 ```
 
