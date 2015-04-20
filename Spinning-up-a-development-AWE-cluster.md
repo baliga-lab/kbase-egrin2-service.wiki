@@ -48,3 +48,9 @@ $ ./start_service
 ### Setting up the client nodes
 
 The steps are almost identical as in the server setup, but instead of `./start_service`, `./start_aweclient` is run. In the project's `deploy.cfg`, ensure that `server-url` is set to the the URL of the server node's IP address.
+
+
+### cMonkey input data
+
+cMonkey2 input data for individual runs is stored in Shock and their shock node ids are passed
+to the individual runs
