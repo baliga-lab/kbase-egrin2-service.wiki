@@ -19,3 +19,12 @@ The interface is kept as simple as possible - it specifies the organism, the gen
 ## Architecture and Design Concepts
 
 The EGRIN2 Service makes heavy use of the Shock and AWE service infrastructure to offload the mostly very compute-intensive work.
+
+Stages:
+
+  1. Split into sub runs
+  2. Run the sub runs
+  3. Process the sub results
+  4. Combine the sub results
+
+
