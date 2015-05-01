@@ -14,4 +14,5 @@ Read how to:
   * [Set up your development environment](wiki/Setting-up-the-development-environment)
   * [Maintain and develop the EGRIN2 service module](wiki/Development-Guidelines-for-the-EGRIN2-Service-Module)
   * [Set up an AWE cluster for development](wiki/Spinning-up-a-development-AWE-cluster)
-  * [Creating a Python based KBase Service](wiki/Creating-a-Python-based-KBase-service)
+  * [Create a Python based KBase Service](wiki/Creating-a-Python-based-KBase-service)
+  * [Develop the EGRIN2 Service](wiki/The-EGRIN2-Service)
