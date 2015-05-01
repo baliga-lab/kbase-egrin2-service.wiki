@@ -16,3 +16,6 @@ See [Development Guidelines](Development-Guidelines-for-the-EGRIN2-Service-Modul
 
 The interface is kept as simple as possible - it specifies the organism, the gene expressions as well as configuration information. It returns a job id that can be used within the UserAndJobState interface.
 
+## Architecture and Design Concepts
+
+The EGRIN2 Service makes heavy use of the Shock and AWE service infrastructure to offload the mostly very compute-intensive work.
