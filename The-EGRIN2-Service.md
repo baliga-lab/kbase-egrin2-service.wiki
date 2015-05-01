@@ -1,4 +1,4 @@
-See [Development Guidelines](wiki/Development-Guidelines-for-the-EGRIN2-Service-Module) for general guidelines for maintenance and development of this service.
+See [Development Guidelines](Development-Guidelines-for-the-EGRIN2-Service-Module) for general guidelines for maintenance and development of this service.
 
 ## The Service Interface
 
