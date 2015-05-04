@@ -8,3 +8,7 @@ This page describes the general guidelines for maintenance and development of th
   * The service skeleton (`*Impl.py`) should not contain the service logic, it is intended to delegate to the service implementation modules. Since the skeleton is frequently regenerated, we try to minimize application logic.
   * The service IDL should be comprehensively and consistently documented.
   * Keep configuration as simple as possible. `deploy.cfg` should be the only supported way to configure the service.
+
+### Running the services
+
+For debugging purposes, we often run the services directly on the command line rather than as a daemon. This simplifies restarts and diagnostics, in order to run these without stopping when the ssh connection breaks, we can run them in a virtual terminal. We recommend tmux over screen for security and usability reasons.
