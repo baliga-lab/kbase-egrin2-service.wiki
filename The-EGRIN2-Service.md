@@ -27,4 +27,8 @@ Stages:
   3. Process the sub results
   4. Combine the sub results
 
+### Stage 0 - Creating the job:
+
+The service relies on the UserandJobState service to communicate the job status to clients.
+
 
