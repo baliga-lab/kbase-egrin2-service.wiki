@@ -29,6 +29,11 @@ Stages:
 
 ### Stage 0 - Creating the job:
 
-The service relies on the UserandJobState service to communicate the job status to clients.
+The service relies on the UserandJobState service to communicate the job status to clients. After creating the initial job, control is delegated to an AWE workflow. The service does this by generating an AWE template, storing information in Shock and submitting the job and required data to the AWE server.
+
+### State 1 - Split into sub runs:
+
+While the user submits a complete gene expression set and organism information to the service, the service is responsible for setting up the entire information to run the ensemble.
+One of the most important steps is 
 
 
