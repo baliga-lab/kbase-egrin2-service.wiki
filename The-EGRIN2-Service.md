@@ -3,15 +3,32 @@ See [Development Guidelines](Development-Guidelines-for-the-EGRIN2-Service-Modul
 ## The Service Interface
 
 ```
-  /* Subject to change*/
-  typedef structure {
-    string organism;
-    string ratios;
-    int num_runs;
-    string config;
-  } EnsembleParams;
+  /* Subject to change */
+    typedef string job_id;
+    typedef structure {
+        string name;
+        list<string> data;
+    } SetEnrichmentSet;
 
-  funcdef run_ensemble(EnsembleParams params) returns (job_id jobid);
+    /*
+    The parameters to run an ensemble.
+    organism - a KEGG code specifying the organism
+    ratios   - gene expressions in tab separated format
+    num_runs - number of runs
+    */
+    typedef structure {
+	      string organism;
+	      string ratios;
+	      int num_runs;
+        int min_cols;
+        string block_defs;
+        string inclusion_block_defs;
+        string exclusion_block_defs;
+        string pipeline;
+        list<SetEnrichmentSet> setenrichment_sets;
+    } EnsembleParams;
+
+    funcdef run_ensemble(EnsembleParams params) returns (job_id jobid);
 ```
 
 The interface is kept as simple as possible - it specifies the organism, the gene expressions as well as configuration information. It returns a job id that can be used within the UserAndJobState interface.
