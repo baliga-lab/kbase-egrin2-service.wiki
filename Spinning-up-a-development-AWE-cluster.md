@@ -49,6 +49,8 @@ $ ./start_service
 
 The steps are almost identical as in the server setup, but instead of `./start_service`, `./start_aweclient` is run. In the project's `deploy.cfg`, ensure that `server-url` is set to the the URL of the server node's IP address.
 
+**Very important !!!**: The AWE client configuration restricts the commands that can be run with the setting `supported_apps` under the section `Client`. Make sure to either set this setting to `*` or add the commands that you want to invoke.
+
 
 ### cMonkey input data
 
