@@ -37,6 +37,8 @@ The interface is kept as simple as possible - it specifies the organism, the gen
 
 The EGRIN2 Service makes heavy use of the Shock and AWE service infrastructure to offload the mostly very compute-intensive work.
 
+Input and output data is passed around using the Shock storage system, by specifying Shock references.
+
 Stages:
 
   1. Split into sub runs
