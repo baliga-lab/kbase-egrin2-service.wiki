@@ -12,3 +12,7 @@ This page describes the general guidelines for maintenance and development of th
 ### Running the services
 
 For debugging purposes, we often run the services directly on the command line rather than as a daemon. This simplifies restarts and diagnostics, in order to run these without stopping when the ssh connection breaks, we can run them in a virtual terminal. We recommend tmux over screen for security and usability reasons.
+
+### Testing the services
+
+When running your services on test instances, don't pass data from your local development machine to remote through unprivileged ports. Use a cloud instance to test instead. The possibility is high that you might get blocked automatically by the KBase firewall.
