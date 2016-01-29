@@ -1,5 +1,6 @@
 See [Development Guidelines](Development-Guidelines-for-the-EGRIN2-Service-Module) for general guidelines for maintenance and development of this service.
 
+
 ## The Service Interface
 
 ```
@@ -26,12 +27,25 @@ See [Development Guidelines](Development-Guidelines-for-the-EGRIN2-Service-Modul
         string exclusion_block_defs;
         string pipeline;
         list<SetEnrichmentSet> setenrichment_sets;
+
+        string target_ws;
+        string result_name;
     } EnsembleParams;
 
     funcdef run_ensemble(EnsembleParams params) returns (job_id jobid);
 ```
 
 The interface is kept as simple as possible - it specifies the organism, the gene expressions as well as configuration information. It returns a job id that can be used within the UserAndJobState interface.
+
+## Usage
+
+Currently, the only piece of data the user is required to submit is the gene expression information
+which is submitted as a text string in tab separated CSV.
+The additional information tells EGRIN2 how to interpret and run the ensemble and where to place the
+information.
+
+The result is stored in an EnsembleResult object with the specified name in the specified target workspace.
+
 
 ## Architecture and Design Concepts
 
