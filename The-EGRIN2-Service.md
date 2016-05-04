@@ -37,6 +37,15 @@ See [Development Guidelines](Development-Guidelines-for-the-EGRIN2-Service-Modul
 
 The interface is kept as simple as possible - it specifies the organism, the gene expressions as well as configuration information. It returns a job id that can be used within the UserAndJobState interface.
 
+## Dependencies
+
+The EGRIN2 service greatly relies on cmonkey2 and egrin2-tools for its functionality and therefore requires that these tools are installed in the environment that the service is run on.
+
+For further information about these tools and their installation and usage, please refer to their respective repositories:
+
+https://github.com/baliga-lab/cmonkey2
+https://github.com/baliga-lab/egrin2-tools
+
 ## Usage
 
 Currently, the only piece of data the user is required to submit is the gene expression information
