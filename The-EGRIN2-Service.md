@@ -47,6 +47,8 @@ https://github.com/baliga-lab/cmonkey2
 
 https://github.com/baliga-lab/egrin2-tools
 
+These dependencies are needed on the AWE clients since they will invoke them through the workflow templates
+
 ## Usage
 
 Currently, the only piece of data the user is required to submit is the gene expression information
