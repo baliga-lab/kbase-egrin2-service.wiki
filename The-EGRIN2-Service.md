@@ -61,7 +61,7 @@ The result is stored in an EnsembleResult object with the specified name in the 
 
 ## Architecture and Design Concepts
 
-The EGRIN2 Service makes heavy use of the Shock and AWE service infrastructure to offload the mostly very compute-intensive work.
+The EGRIN2 Service makes heavy use of the Shock and AWE service infrastructure to offload the mostly very compute-intensive work. The service does this by generating an AWE template on the fly, storing information in Shock and submitting the job and required data to the AWE server.
 
 Input and output data is passed around using the Shock storage system, by specifying Shock references.
 
@@ -69,16 +69,21 @@ Stages:
 
   1. Split into sub runs
   2. Run the sub runs
-  3. Process the sub results
-  4. Combine the sub results
+  3. Process and combine the sub run results
 
 ### Stage 0 - Creating the job:
 
-The service relies on the UserandJobState service to communicate the job status to clients. After creating the initial job, control is delegated to an AWE workflow. The service does this by generating an AWE template, storing information in Shock and submitting the job and required data to the AWE server.
+The service relies on the UserandJobState service to communicate the job status to clients. After creating the initial job, control is delegated to an AWE workflow. 
 
-### State 1 - Split into sub runs:
+### Stage 1 - Split into sub runs:
 
 While the user submits a complete gene expression set and organism information to the service, the service is responsible for setting up the entire information to run the ensemble.
-One of the most important steps is 
+The first step in an ensemble run is splitting the input into a fixed, user-defined number of cmonkey2 runs.
 
+### Stage 2 - Run sub runs
 
+The parameterized runs that were defined in Stage 1, are performed on parallel AWE client instances.
+
+### Stage 3 - Process and combine run results
+
+After State 2 has successfully finished, the assembly step processes and combines the run results and stores them into the user's workspace.
